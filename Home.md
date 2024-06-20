@@ -55,3 +55,5 @@ Compile the code in VSCode Terminal (See readme for this repo)
 To run on windows, don't follow `./main` line in readme. Instead, type `.\main`
 
 The simulation data will both print to the terminal, as well as log to a txt file in the 'output' folder of the directory
+
+Consider renaming the file after running the sim to give it an identifiable name. and also to avoid overwriting the data the next time you run this script
